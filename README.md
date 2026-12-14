@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DylanPGP/DylanPGP/main/sticker.gif" width="150" alt="Sticker" />
+  <img src="https://raw.githubusercontent.com/DylanPGP/DylanPGP/main/1000053611.gif" width="150" alt="Sticker" />
 </p>
